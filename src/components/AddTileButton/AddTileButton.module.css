@@ -1,0 +1,47 @@
+.addButton {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 100;
+}
+
+.addButton:hover {
+  transform: scale(1.1);
+  background: var(--accent-hover);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.addButton:active {
+  transform: scale(1.05);
+}
+
+.icon {
+  font-size: 2rem;
+  font-weight: 300;
+  color: white;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .addButton {
+    bottom: 1rem;
+    right: 1rem;
+    width: 56px;
+    height: 56px;
+  }
+
+  .icon {
+    font-size: 1.75rem;
+  }
+}

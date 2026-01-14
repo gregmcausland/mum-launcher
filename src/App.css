@@ -1,0 +1,81 @@
+.app {
+  min-height: 100vh;
+  position: relative;
+  transition: background-color 0.3s ease;
+}
+
+.app-overlay {
+  min-height: 100vh;
+  position: relative;
+  background: transparent;
+}
+
+/* For custom image backgrounds, add a subtle overlay to improve readability */
+.app[style*="backgroundImage"] .app-overlay {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+[data-theme='light'] .app[style*="backgroundImage"] .app-overlay {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.settings-button {
+  position: fixed;
+  top: 1.5rem;
+  left: 1.5rem;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 50;
+}
+
+.settings-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px var(--shadow);
+  border-color: var(--accent);
+}
+
+.settings-button:active {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .settings-button {
+    top: 1rem;
+    left: 1rem;
+    width: 44px;
+    height: 44px;
+    font-size: 1.25rem;
+  }
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.loader {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

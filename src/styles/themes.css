@@ -1,0 +1,23 @@
+/* Light Theme */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f5f5;
+  --text-primary: #222222;
+  --text-secondary: #666666;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --border: #e5e5e5;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Dark Theme */
+[data-theme='dark'] {
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #2a2a2a;
+  --text-primary: #eeeeee;
+  --text-secondary: #aaaaaa;
+  --accent: #60a5fa;
+  --accent-hover: #3b82f6;
+  --border: #3a3a3a;
+  --shadow: rgba(0, 0, 0, 0.3);
+}

@@ -1,0 +1,116 @@
+.container {
+  padding: 1rem 0;
+}
+
+.container h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.typeSelector {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.typeSelector button {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.typeSelector button:hover {
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.typeSelector button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.colorPicker {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.presetColors {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+}
+
+.colorSwatch {
+  aspect-ratio: 1;
+  border: 2px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.colorSwatch:hover {
+  transform: scale(1.1);
+  border-color: var(--accent);
+}
+
+.customColorInput {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.customColorInput label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.customColorInput input[type='color'] {
+  width: 60px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.imageUpload {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.uploadButton {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: white;
+  background: var(--accent);
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.uploadButton:hover {
+  background: var(--accent-hover);
+}
+
+.fileInput {
+  display: none;
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
